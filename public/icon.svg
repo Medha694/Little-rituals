@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F7F2" />
+      <stop offset="100%" stop-color="#DCEBFA" />
+    </linearGradient>
+    <linearGradient id="ribbonMain" x1="120" y1="140" x2="392" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCEBFA" />
+      <stop offset="55%" stop-color="#BBD5F0" />
+      <stop offset="100%" stop-color="#8FB5DC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Cream & Powder Blue Stationery Canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="#F8F7F2" stroke="#BBD5F0" stroke-width="6" />
+
+  <!-- Subtle Corner Pearls & Sparkles -->
+  <circle cx="104" cy="108" r="10" fill="#F8F7F2" stroke="#8FB5DC" stroke-width="4" />
+  <circle cx="408" cy="108" r="10" fill="#F8F7F2" stroke="#8FB5DC" stroke-width="4" />
+  <path d="M120 388L127 405L144 412L127 419L120 436L113 419L96 412L113 405L120 388Z" fill="#8FB5DC" />
+  <path d="M392 380L398 395L413 401L398 407L392 422L386 407L371 401L386 395L392 380Z" fill="#637F9D" />
+
+  <!-- Delicate Satin Blue Bow -->
+  <path d="M226 266C188 320 144 366 112 396L156 350L192 388C218 352 238 308 248 268Z" fill="#8FB5DC" stroke="#405C78" stroke-width="10" stroke-linejoin="round" />
+  <path d="M286 266C324 320 368 366 400 396L356 350L320 388C294 352 274 308 264 268Z" fill="#8FB5DC" stroke="#405C78" stroke-width="10" stroke-linejoin="round" />
+
+  <path d="M242 246C202 168 112 146 86 198C66 240 112 292 188 272C214 265 230 256 242 246Z" fill="url(#ribbonMain)" stroke="#405C78" stroke-width="10" stroke-linejoin="round" />
+  <path d="M220 242C186 208 134 194 114 214" stroke="#F8F7F2" stroke-width="8" stroke-linecap="round" opacity="0.9" />
+
+  <path d="M270 246C310 168 400 146 426 198C446 240 400 292 324 272C298 265 282 256 270 246Z" fill="url(#ribbonMain)" stroke="#405C78" stroke-width="10" stroke-linejoin="round" />
+  <path d="M292 242C326 208 378 194 398 214" stroke="#F8F7F2" stroke-width="8" stroke-linecap="round" opacity="0.9" />
+
+  <!-- Center Satin Knot & Pearl -->
+  <rect x="232" y="218" width="48" height="56" rx="22" fill="#BBD5F0" stroke="#405C78" stroke-width="10" />
+  <circle cx="256" cy="246" r="13" fill="#F8F7F2" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Little Rituals",
+  "description": "A dreamy Blue Coquette luxury stationery habit tracker for daily rituals, gingham calendar reflections, and milestone streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
